@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "Ho ho ho, sorry, kiddo! The elves packed by ribbon colour this year, "
-    "so you got socks and someone in Ohio got your bike. Ohio sends its thanks."
+    "Ho ho ho, sorry, kiddo: Rudolph's nose died, we navigated by Christmas "
+    "lights, and your bike is now parked at the house with better decorations."
 )
 
 
