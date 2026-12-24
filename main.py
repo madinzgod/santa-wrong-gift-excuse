@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "Ho ho ho, sorry, kiddo: Rudolph's nose died, we navigated by Christmas "
-    "lights, and your bike is now parked at the house with better decorations."
+    "Ho ho—sorry, kiddo: your bike is under the tree next door, because "
+    "their dog has been very good and, frankly, has better handwriting."
 )
 
 
