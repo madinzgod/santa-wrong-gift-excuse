@@ -1,8 +1,9 @@
 import os
 
 TEXT = (
-    "Ho ho—whoops. I gave your drone to the kid next door; he left out "
-    "cookies, you left out a strongly worded note about my parking."
+    "Ho ho—sorry, kiddo. I came to leave your bike, ate the cookies, read "
+    "your note saying 'prove it, old man,' panicked, and left socks. "
+    "Consider this evidence, detective."
 )
 
 
