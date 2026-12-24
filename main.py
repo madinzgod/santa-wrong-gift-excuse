@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "Ho ho—sorry, kiddo: your bike is under the tree next door, because "
-    "their dog has been very good and, frankly, has better handwriting."
+    "Ho ho—whoops. I gave your drone to the kid next door; he left out "
+    "cookies, you left out a strongly worded note about my parking."
 )
 
 
